@@ -1,0 +1,13 @@
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\AbraxisAudio.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\AbraxisAudio.pdb
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\0Harmony.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\Assembly-CSharp-firstpass.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\Assembly-CSharp.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\BepInEx.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\UnityEngine.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\bin\Debug\UnityEngine.UI.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\obj\Debug\AbraxisAudio.csproj.AssemblyReference.cache
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\obj\Debug\AbraxisAudio.csproj.CoreCompileInputs.cache
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\obj\Debug\AbraxisA.2EF3706F.Up2Date
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\obj\Debug\AbraxisAudio.dll
+C:\Users\Chase B\source\repos\AbraxisAudio\AbraxisAudio\obj\Debug\AbraxisAudio.pdb
